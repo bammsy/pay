@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "payalerts",
+  "version": "${version}",
+  "name": "PayAlerts",
+  "description": "Zeigt bei Crystal-Pay-Zahlungen auf shopsurvival.net Bildschirm-Animationen an. Je mehr Geld, desto krasser. Nur auf deinem Bildschirm.",
+  "authors": ["PayAlerts"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.payalerts.PayAlertsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
